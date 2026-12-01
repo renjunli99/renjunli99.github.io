@@ -106,3 +106,8 @@
 .internships-logos a{display:block}
 .internships-logos img{display:block;height:34px;width:auto}
 @media(max-width:620px){.internships{padding:14px}.internships-logos{gap:12px 24px}.internships-logos img{height:26px}}
+.badge.arxiv{display:inline-flex;align-items:center;gap:4px;background:#fdf2f2;color:#a51c1c;border:1px solid #f2d0d0}
+.badge.arxiv svg{width:10px;height:10px;flex:none}
+.paper-links a.arxiv-link{display:inline-flex;align-items:center;gap:4px;color:#a51c1c}
+.paper-links a.arxiv-link:hover{color:var(--orange)}
+.paper-links a.arxiv-link svg{width:11px;height:11px;flex:none}
